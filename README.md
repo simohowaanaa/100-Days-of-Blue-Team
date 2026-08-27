@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="https://progress-bar.xyz/11/?scale=100&width=420&color=4aa0d5&suffix=%20/%20100" alt="progression 11/100" />
+<img src="https://progress-bar.xyz/12/?scale=100&width=420&color=4aa0d5&suffix=%20/%20100" alt="progression 12/100" />
 
 </div>
 
@@ -49,6 +49,7 @@ Domaines : Network Forensics, SOC, Threat Intelligence, Web Security, Reverse En
 | 009 | IcedID Lab | CyberDefenders | Threat Intelligence | Easy | Pivot VirusTotal/Malpedia/Tria.ge, macro XLM, IOCs, GOLD CABIN | [Lire](./Day-009/) |
 | 010 | Red Stealer Lab | CyberDefenders | Threat Intelligence | Easy | VirusTotal/MalwareBazaar/ThreatFox, C2, YARA, RedLine Stealer | [Lire](./Day-010/) |
 | 011 | SOC338 — Lumma Stealer | LetsDefend | SOC / Alert Triage | Medium | Playbook SOC, phishing ClickFix, EDR/containment, True Positive | [Lire](./Day-011/) |
+| 012 | SOC334 — Apache Tomcat RCE | LetsDefend | SOC / Web Attack | Hard | RCE CVE-2024-50379, race condition, web-shell JSP, access logs | [Lire](./Day-012/) |
 
 ## Techniques MITRE ATT&CK couvertes
 
